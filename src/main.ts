@@ -55,7 +55,7 @@ function records() { slip({ t: 'This is only the last quarter', p: 'Everything s
 async function file() {
   slip(null); w.guard.busy = true; await w.fly('desk', 1.1); audio.fx('tap', .8);
   open(`<article class="doc"><header><h2>Case 001:<br>The Giver</h2><span>Form 24/12<br>in triplicate</span></header>
-  <dl><dt>Subject</dt><dd>Diana Zhelikhovska</dd><dt>Age</dt><dd>25, as of 24 December</dd><dt>Occupation</dt><dd>Former international executive. Coder. Professional giver.</dd><dt>Motive</dt><dd>None found. We looked quite hard.</dd></dl>
+  <dl><dt>Subject</dt><dd>Diana Zhelikhovska</dd><dt>Age</dt><dd>25, as of 24 December</dd><dt>Occupation</dt><dd>Former AIVP. Coder. Professional giver.</dd><dt>Motive</dt><dd>None found. We looked quite hard.</dd></dl>
   <blockquote>“I am a giver. It is also my doom.”</blockquote>
   <p>So the subject has identified the problem, documented the problem, and decided to continue the problem.</p><p>Impressive.</p>
   <p><b>Prescribed treatment:</b> receive gifts. Occasionally. Without arguing.</p>
